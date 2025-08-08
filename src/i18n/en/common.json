@@ -1,0 +1,36 @@
+{
+  "auth": {
+    "missing_fields": "Missing required fields: {{fields}}",
+    "invalid_email": "Invalid email format",
+    "email_in_use": "This email is already in use",
+    "verification_sent": "Verification code sent to your email",
+    "unauthorized_Invalid_token": "Unauthorized - Invalid token format",
+    "session_expired": "Session expired, please login again",
+    "user_not_found": "User not found",
+    "verify_your_email": "Please verify your email first",
+    "login_failed": "Login failed",
+    "signup_failed": "Signup failed",
+    "invalid_password": "Invalid password",
+    "id_card_in_use": "This ID card is already in use",
+    "verify_email": "Please verify your email first",
+    "login_success": "Logged in successfully",
+    "signup_success": "signed up in successfully",
+    "email_taken": "Email taken",
+    "expired_code": "Invalid or expired code",
+    "already_verified": "Account is already verified",
+    "verified_successfully": "Email verified successfully",
+    "verification_code_sent": "Verification code sent to your email",
+    "password_reset_code_sent": "Password reset code sent to your email",
+    "password_reset_code_validated_successfully": "Password reset code validated successfully",
+    "password_reset_success": "Password reset successfully",
+    "access_denied": "Access denied"
+  },
+  "cert": {
+    "all_certificates_fetched": "All certificates have been brought",
+    "certificate_not_found": "Certificate not found",
+    "certificate_fetched_successfully": "Certificate fetched successfully",
+    "not_authorized_to_view": "Not authorized to view",
+    "certificate_created_and_sent": "Certificate has been created and sent to the provided email",
+    "error_creating_certificate": "There was an error creating the certificate"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "auth": {
+    "missing_fields": "{{fields}} :جميع الحقول مطلوبة",
+    "invalid_email": "صيغة البريد الإلكتروني غير صالحة",
+    "email_in_use": "هذا البريد الإلكتروني مستخدم بالفعل",
+    "verification_sent": "تم إرسال رمز التحقق إلى بريدك الإلكتروني",
+    "unauthorized_Invalid_token": "غير مصرح به - تنسيق الرمز غير صالح",
+    "session_expired": "انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى",
+    "user_not_found": "لم يتم العثور على المستخدم",
+    "verify_your_email": "يرجى تأكيد البريد الإلكتروني أولاً",
+    "login_failed": "فشل تسجيل الدخول",
+    "signup_failed": "فشل تسجيل حساب جديد",
+    "invalid_password": "كلمة السر غير صحيحة",
+    "id_card_in_use": "بطاقة الهوية مستخدم بالفعل",
+    "verify_email": "يرجى التحقق من بريدك الإلكتروني أولاً",
+    "login_success": "تم تسجيل الدخول بنجاح",
+    "signup_success": "تم التسجيل بنجاح",
+    "email_taken": "هذا البريد مستخدم بالفعل",
+    "expired_code": "رمز غير صالح أو منتهي الصلاحية",
+    "already_verified": "الحساب مفعل بالفعل",
+    "verified_successfully": "تم تفعيل البريد الإلكتروني بنجاح",
+    "verification_code_sent": "تم إرسال رمز التحقق إلى بريدك الإلكتروني",
+    "password_reset_code_sent": "تم إرسال رمز إعادة تعيين كلمة المرور إلى بريدك",
+    "password_reset_code_validated_successfully": "تم التحقق من صحة رمز إعادة التعيين",
+    "password_reset_success": "تم إعادة تعيين كلمة المرور بنجاح",
+    "access_denied": "تم الرفض"
+  },
+  "cert": {
+    "all_certificates_fetched": "تم جلب جميع الشهادات",
+    "certificate_not_found": "لم يتم العثور على الشهادة",
+    "certificate_fetched_successfully": "تم جلب الشهادة بنجاح",
+    "not_authorized_to_view": "غير مصرح له بالعرض",
+    "certificate_created_and_sent": "تم إنشاء الشهادة وإرسالها إلى البريد الإلكتروني المقدم",
+    "error_creating_certificate": "هناك خطأ في إنشاء الشهادة"
+  }
+}
